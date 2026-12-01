@@ -2,8 +2,8 @@ jsonschema==4.26.0
 Pillow==13.0.0
 pytest==9.2.0
 referencing>=0.37.0
-deepdiff>=9.1.0
-ruff>=0.17.3
+deepdiff>=9.2.1
+ruff>=0.17.6
 pre-commit>=4.7.0
 mypy>=2.4.1
 types-jsonschema
